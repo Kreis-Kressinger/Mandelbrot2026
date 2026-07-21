@@ -44,7 +44,7 @@ int main(){
 	printf("prod: ");print_complex(prod);
 	printf("prod.re %f, sqrt(prod.re)=%f\n",prod.re,sqrt(prod.re));
 	Complex sum = add_complex(z1,z2);
-	print_complex(sum)	;
+	print_complex(sum);
 
 
 	// Implementiere ein x-y-Gitter das von x = -2 bis x=1 und y=-1 bis x=1 die Werte in einem Raster von double Delta = 0.01 abspeichert
