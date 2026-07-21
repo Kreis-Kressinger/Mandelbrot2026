@@ -4,19 +4,9 @@
 
 #define WINDOWNAME "Apfelmann"
 
-void display_apfelmann(int *a){
-	InitWindow(350, 250, WINDOWNAME);
+void DisplayApfelmann(int *a){
 	
-
-
-
-
-
-
-
-
-
-
-
-
+	InitWindow(width, height, WINDOWNAME);
+	scanf("%d", width);
+	CloseWindow();
 }

@@ -63,7 +63,7 @@ int main(){
 		}
 	}
 
-	display_apfelmann(&resultarray[0][0]);
+	DisplayApfelmann(&resultarray[0][0]);
 
 	// Implementiere ein x-y-Gitter das von x = -2 bis x=1 und y=-1 bis x=1 die Werte in einem Raster von double Delta = 0.01 abspeichert
 	return 0;
