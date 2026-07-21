@@ -1,12 +1,10 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
-#include "display.c"
+#include "complex.h"
+#include "display.h"
 
-typedef struct{
-	double im;
-	double re;
-} Complex;
+
 
 Complex add_complex(Complex c1, Complex c2){
 	Complex retval;
