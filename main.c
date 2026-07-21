@@ -45,7 +45,25 @@ int main(){
 	printf("prod.re %f, sqrt(prod.re)=%f\n",prod.re,sqrt(prod.re));
 	Complex sum = add_complex(z1,z2);
 	print_complex(sum);
+	
+	// seperate	
 
+	int resultarray[200][300] = {0};
+	
+	float x, y;
+	x = -2.0;
+	y = -1.0;
+
+	Complex a, b;
+
+	for(int i = 0; i < 200; i++){
+		for(int j = 0; j < 300; j++){
+	
+
+		}
+	}
+
+	display_apfelmann(&resultarray[0][0]);
 
 	// Implementiere ein x-y-Gitter das von x = -2 bis x=1 und y=-1 bis x=1 die Werte in einem Raster von double Delta = 0.01 abspeichert
 	return 0;
