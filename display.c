@@ -4,6 +4,8 @@
 
 #define WINDOWNAME "Apfelmann"
 
+// NOTICE: THIS PROGRAM USES A MODIFIED VERSION OF RAYLIB
+
 void DisplayApfelmann(int *a){
 	
 	InitWindow(500, 500, WINDOWNAME);

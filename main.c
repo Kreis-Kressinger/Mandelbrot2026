@@ -6,6 +6,9 @@
 
 #define MAX_ITERATIONS 100
 
+// NOTICE: THIS PROGRAM USES A MODIFIED VERSION OF RAYLIB
+// Using the GNU Affero 3.0 License or later. Copyright Kreis Kressinger 2026
+
 double Abs(double arg){
 	return arg < 0. ? -1.*arg : arg;
 }
