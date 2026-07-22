@@ -7,17 +7,18 @@
 void DisplayApfelmann(int *a){
 	
 	InitWindow(500, 500, WINDOWNAME);
-	
+	BeginDrawing();
 	for(int i = 0; i < 200*300; i++){
-		BeginDrawing();
+		
 		if(*a == 1){
 			DrawPixel(i % 300, i / 300, MAGENTA);
 		} else{
 			DrawPixel(i % 300, i / 300, ORANGE);
 		}
-		EndDrawing();
+		
 	a++;
 	}
+	EndDrawing();
 	
 	while(!WindowShouldClose());
 	
