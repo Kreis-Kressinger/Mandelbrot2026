@@ -15,7 +15,7 @@ void DisplayApfelmann(int *a){
 		if(*a == 1){
 			DrawPixel(i % 300, i / 300, MAGENTA);
 		} else{
-			DrawPixel(i % 300, i / 300, ORANGE);
+			DrawPixel(i % 300, i / 300, YELLOW);
 		}
 		
 	a++;
